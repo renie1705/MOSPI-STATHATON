@@ -1,0 +1,39 @@
+# Backend Requirements for MoSPI Data Gateway
+# Privacy Enforcement Engine & FastAPI Server
+
+# Core Framework
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+pydantic==2.10.6
+
+# Testing
+pytest==8.3.4
+pytest-asyncio==0.25.2
+pytest-cov==6.0.0
+
+# Database (for production deployment)
+# Uncomment when connecting to PostgreSQL
+# asyncpg==0.30.0
+# sqlalchemy==2.0.36
+# psycopg2-binary==2.9.10
+
+# Security & Authentication
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+python-multipart==0.0.20
+
+# Logging & Monitoring
+python-json-logger==3.2.1
+
+# Development Tools
+black==24.10.0
+flake8==7.1.1
+mypy==1.14.0
+
+# Optional: For advanced SQL parsing (if needed)
+# sqlparse==0.5.3
+
+# External Data Fetching
+requests==2.32.3
+python-dotenv==1.0.1
+pandas==2.2.0

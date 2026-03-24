@@ -1,0 +1,12 @@
+[
+  { "state": "Andhra Pradesh", "district": "Anantapur", "population": 4081148, "literacy_rate": 63.57, "avg_income": 12500 },
+  { "state": "Andhra Pradesh", "district": "Chittoor", "population": 4174064, "literacy_rate": 71.53, "avg_income": 13200 },
+  { "state": "Karnataka", "district": "Bangalore Urban", "population": 9621551, "literacy_rate": 87.67, "avg_income": 25000 },
+  { "state": "Karnataka", "district": "Mysore", "population": 3001127, "literacy_rate": 72.79, "avg_income": 15600 },
+  { "state": "Tamil Nadu", "district": "Chennai", "population": 4646732, "literacy_rate": 90.18, "avg_income": 22500 },
+  { "state": "Tamil Nadu", "district": "Coimbatore", "population": 3458045, "literacy_rate": 83.98, "avg_income": 18900 },
+  { "state": "Kerala", "district": "Thiruvananthapuram", "population": 3301427, "literacy_rate": 93.02, "avg_income": 19500 },
+  { "state": "Kerala", "district": "Ernakulam", "population": 3282388, "literacy_rate": 95.89, "avg_income": 21000 },
+  { "state": "Maharashtra", "district": "Mumbai City", "population": 3085411, "literacy_rate": 89.21, "avg_income": 28500 },
+  { "state": "Maharashtra", "district": "Pune", "population": 9429408, "literacy_rate": 86.15, "avg_income": 23400 }
+]
